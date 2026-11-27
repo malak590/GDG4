@@ -1,0 +1,198 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.page1 {
+    background-image: url(./Imgs/Imgs/image-hero.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 70vh;
+    color: white;
+}
+
+.container {
+    margin: 0 auto;
+    padding: 80px;
+    max-width: 1000px;
+}
+
+.page1 nav {
+    display: flex;
+    text-decoration: none;
+    justify-content: space-between;
+
+
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    gap: 30px;
+    color: white;
+}
+
+nav .logo span {
+    font-size: 40px;
+    font-weight: 900;
+
+}
+
+nav .logo {
+    margin-top: -10px;
+
+}
+
+.contain_pg1 {
+    display: flex;
+    width: 400px;
+    height: 200px;
+    border: solid 2px white;
+    padding: 30px 10px;
+    margin-top: 150px;
+}
+
+.contain_pg1 span {
+    font-weight: 500;
+    font-size: 40px;
+
+
+}
+
+ .page3 header
+ {
+    display: flex;
+ justify-content: center;
+    gap: 850px;
+    margin-top: 20px;
+
+
+}
+ .page3 header span{
+  font-size: 30px;
+}
+
+
+
+
+.page2{
+    margin: 100px;
+    display: flex;
+}
+.imge1_pg2{
+    padding: 80px;
+}
+.imge1_pg2 img{
+    width: 500px;
+    position: relative;
+}
+.imge2_pg2{
+     width: 500px;
+     padding: 100px;
+     background-color:white;
+     position: absolute;
+     /* top: px; */
+     right:400px;
+     bottom: -400px;
+}
+.imge2_pg2 p{
+    margin: 20px 0;
+} 
+.imge2_pg2 span{
+font-size: 25px;
+
+} 
+
+.upper , .lower{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}    
+/* .lower img{
+position: relative;
+
+} */
+.page3 .child{
+position: relative;
+height: 500px;
+}
+.child span{
+    position: absolute;
+    bottom: 80px;
+    left: 40px;
+    color: white;
+    font-size: 25px;
+} 
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.footer {
+  background-color: #000;
+  color: #fff;
+  padding: 48px 0;
+}
+
+.footer__container {
+  width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.footer__logo {
+  display: inline-block;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 24px;
+}
+
+.footer__nav {
+  display: flex;
+  gap: 32px;
+}
+
+.footer__nav a {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.footer__nav a:hover {
+  opacity: 0.6;
+}
+
+.footer__right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 24px;
+}
+
+.footer__social {
+  display: flex;
+  gap: 16px;
+}
+
+.footer__social a {
+  font-size: 22px;
+}
+
+.footer__social a:hover {
+  color: #f08a7e;
+}
+
+.footer__copy {
+  font-size: 13px;
+  color: #aaa;
+}
+
